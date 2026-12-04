@@ -1,3 +1,13 @@
+0.8.0:
+  official v0.8.0 general release
+  visual momentary device editor with live YAML preview, presets, and LAN/cloud hosting
+  one-click bidirectional config synchronization via authenticated options flow webhook
+  native registry identity resolution deprecating momentary.meta.json
+  self-cleaning automatic orphan device and entity removal on reload
+  async executor-backed atomic file writes and removal of undeclared dependencies
+  leak-free timer lifecycle management and timezone-safe UTC state restoration
+  probatio validation engine compatibility for modern Home Assistant 2026.7+
+
 0.8.0-beta.2:
   correlate entities and devices directly against Home Assistant registries in BlendedCfg
   deprecate momentary.meta.json and eliminate sidecar storage dependency
